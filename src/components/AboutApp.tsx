@@ -1,5 +1,6 @@
 import { useState } from "react";
-import { Download, Facebook, Instagram, Music2, PlayCircle, Youtube } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { ArrowUpRight, Download, Facebook, Instagram, Music2, PlayCircle, Youtube } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { EntertainmentIcon } from "@/components/EntertainmentIcon";
 import { appScreenshots } from "@/data/screenshots";
@@ -43,6 +44,7 @@ export function AboutApp() {
           <p className="text-sm font-bold uppercase text-primary">{c.eyebrow}</p>
           <h2 className="font-display text-3xl font-extrabold sm:text-4xl">{c.title}</h2>
           <p className="max-w-2xl leading-relaxed text-muted-foreground">{c.intro}</p>
+          <Button asChild variant="outline"><Link to="/app-details">{lang === "en" ? "Explore the app in detail" : "অ্যাপের বিস্তারিত দেখুন"}<ArrowUpRight className="size-4" aria-hidden="true" /></Link></Button>
         </div>
         <div className="mx-auto mt-10 grid max-w-3xl grid-cols-3 gap-3 sm:gap-8">
           {appScreenshots.filter((s) => ["Home", "Music", "Library"].includes(s.title)).map((s) => (

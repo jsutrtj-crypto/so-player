@@ -1,3 +1,6 @@
+- [ ] Finish detailed app presentation, factual website privacy and all-screenshot image sitemap; verify mobile/desktop.
+- [ ] Submit updated image sitemap to Google: waits for publishing the updated sitemap on the public site.
+- [ ] Complete Android-app privacy details: waits for owner disclosure of app data collection and third-party services.
 - [x] Add supplied Yandex verification file and meta tag; HTTP 200 and exact token verified locally, Google verification preserved. Publish and Yandex ownership confirmation remain owner actions.
 - [x] Improve original app description and presentation, update factual website privacy disclosures, add terms and download safety pages; mobile/desktop navigation, images, languages and 18 tests verified. Android app-specific data practices remain unverified pending owner details.
 - [x] Set uploaded 3.0.14 as latest; preserved 3.0.13 and all older APKs. Mobile main-button download verified: 220250901 bytes, SHA-256 identical to owner's upload; 16 targeted tests passed.

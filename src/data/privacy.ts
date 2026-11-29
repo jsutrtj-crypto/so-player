@@ -1,5 +1,5 @@
 export const privacyPolicy = {
-  lastUpdated: "November 21, 2026",
+  lastUpdated: "November 25, 2026",
   websiteCollectsPersonalInformation: true,
   contactEmail: "sksiam827@gmail.com" as string | null,
   sections: [
@@ -21,7 +21,7 @@ export const privacyPolicy = {
     },
     {
       title: "Android app information",
-      body: "The app owner previously stated that the Android app does not collect personal information. The uploaded APK's permissions, advertising services and third-party data handling have not been independently audited here. Check the app's permission prompts and contact support for app-specific information before granting access. Do not interpret this website policy as a guarantee about the app's data handling.",
+      body: "This policy covers the website and APK delivery. The Android app's data collection, retention periods, permissions, advertising services and third-party data handling have not yet been confirmed by the owner for this policy. App screenshots show product screens, not evidence of privacy practices. Check the app's permission prompts and contact support for app-specific information before granting access. Do not interpret this website policy as a guarantee that the Android app collects no personal information.",
     },
     {
       title: "Support and account requests",

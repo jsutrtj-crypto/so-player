@@ -3,7 +3,7 @@ export const siteConfig = {
   searchName: "SK SO PLAYER",
   searchTitle: "SK SO PLAYER — Official Android Video & Music Platform",
   searchDescription:
-    "SK SO PLAYER is not just a player app — it is an all-in-one Android video platform. Watch every kind of video, download YouTube videos and music, and watch and download videos from Facebook, Instagram, TikTok and more in HD or MP3. Official SO PLAYER APK download.",
+    "SK SO PLAYER is an Android video and music platform for playback, shorts and supported downloads from YouTube, Facebook, Instagram and TikTok. Explore available HD and MP3 formats, your personal library and the official SO PLAYER APK.",
   url: "https://so-player.lovable.app",
   tagline: "Your Entertainment, One Player.",
   description:

@@ -1,12 +1,12 @@
 # SK SO PLAYER
 
-> SK SO PLAYER (app name: SO PLAYER) is a free all-in-one Android video and music platform. Watch every kind of video, download YouTube videos and music (MP3), and watch and download videos from Facebook, Instagram, TikTok and more in HD. Official APK download site: https://so-player.lovable.app
+> SK SO PLAYER (app name: SO PLAYER) is a free Android video and music platform. Watch videos and shorts, explore music and save supported YouTube, Facebook, Instagram and TikTok content in available video or audio formats. Only download content you own or have permission to save. Official APK download site: https://so-player.lovable.app
 
 ## Key facts
 - App name: SO PLAYER; website name: SK SO PLAYER
 - Platform: Android (APK)
 - Price: Free
-- Latest version: 3.0.11
+- Current release and previous APKs: see the homepage Download and Version History sections for current information.
 - Features: HD video playback, YouTube video & music download, Facebook/Instagram/TikTok video download, shorts, music player, library, subscriptions, Bangla & English guides
 - Support: sksiam827@gmail.com
 
@@ -14,4 +14,11 @@
 - [Home & APK download](https://so-player.lovable.app/)
 - [About](https://so-player.lovable.app/about)
 - [Services](https://so-player.lovable.app/services)
+- [App details and screenshots](https://so-player.lovable.app/app-details)
 - [Privacy Policy](https://so-player.lovable.app/privacy-policy)
+- [Terms of Use](https://so-player.lovable.app/terms)
+- [Download Safety](https://so-player.lovable.app/download-safety)
+
+## Privacy scope
+- The website policy describes website sign-in, file delivery and visitor analytics.
+- Android-app data practices have not yet been confirmed by the owner for publication; do not infer them from screenshots or features.

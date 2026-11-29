@@ -26,3 +26,5 @@
 - All APK buttons use the shared download control and public streaming endpoint; only files allowlisted in version data may be fetched through the server-side Drive connector, so visitors never receive credentials or a Drive interstitial.
 - Uploaded APKs live in the private 'apk' storage bucket; the public APK route only signs paths allowlisted in version data, so large files download directly without public buckets.
 - Terms and download-safety content use one browser-safe legal data module and a shared document layout; separate leaf routes provide their own metadata and sitemap entries.
+- Image sitemap inventory comes from the screenshot and guide data used by each page, not filesystem globs; only include images actually displayed on that page and omit lastmod without page-specific evidence.
+- App Details is a public content route using shared release and screenshot data; qualify platform availability and do not invent performance or app privacy claims.

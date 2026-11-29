@@ -33,23 +33,30 @@ function PrivacyPolicyPage() {
     <div className="min-h-screen bg-background text-foreground">
       <Header currentPage="privacy-policy" />
       <main>
-        <article className="mx-auto max-w-4xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
+        <article className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
           <p className="text-sm font-bold uppercase text-primary">{siteConfig.name}</p>
           <h1 className="mt-3 font-display text-4xl font-extrabold sm:text-5xl">Privacy Policy</h1>
           <p className="mt-4 text-sm text-muted-foreground">
             Last updated: {privacyPolicy.lastUpdated}
           </p>
           <p className="mt-8 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-            This page explains the information practices described by the SO PLAYER owner for this website and the APK download.
+            Understand what happens when you browse this website, sign in, download an APK or contact support. Android-app data practices are listed separately below because they have not yet been confirmed.
           </p>
 
-          <div className="mt-10 divide-y border-y">
-            {privacyPolicy.sections.map((section) => (
-              <section key={section.title} className="py-6 sm:py-8">
-                <h2 className="font-display text-xl font-bold">{section.title}</h2>
-                <p className="mt-3 leading-relaxed text-muted-foreground">{section.body}</p>
-              </section>
-            ))}
+          <div className="mt-10 grid gap-8 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-12">
+            <nav aria-label="Privacy topics" className="self-start border-l-2 border-primary pl-4 lg:sticky lg:top-24">
+              <p className="mb-3 text-xs font-bold uppercase text-muted-foreground">On this page</p>
+              <ol className="space-y-3">{privacyPolicy.sections.map((section, index) => <li key={section.title}><a href={`#privacy-${index + 1}`} className="text-sm font-semibold transition-colors hover:text-primary">{section.title}</a></li>)}</ol>
+            </nav>
+            <div className="divide-y border-y">
+              {privacyPolicy.sections.map((section, index) => (
+                <section id={`privacy-${index + 1}`} key={section.title} className="py-6 sm:py-8">
+                  <span className="text-xs font-bold text-primary">{String(index + 1).padStart(2, "0")}</span>
+                  <h2 className="mt-2 font-display text-xl font-bold">{section.title}</h2>
+                  <p className="mt-3 leading-relaxed text-muted-foreground">{section.body}</p>
+                </section>
+              ))}
+            </div>
           </div>
 
           <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
@@ -60,7 +67,7 @@ function PrivacyPolicyPage() {
             <Button asChild variant="outline"><Link to="/download-safety">Download Safety</Link></Button>
           </div>
 
-          <section className="mt-8 rounded-2xl border bg-muted/60 p-5 sm:p-6">
+          <section className="mt-8 border-y py-6">
             <h2 className="font-display text-lg font-bold">Contact</h2>
             {privacyPolicy.contactEmail ? (
               <p className="mt-2 text-muted-foreground">
