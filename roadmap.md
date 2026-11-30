@@ -1,4 +1,5 @@
-- [ ] Finish detailed app presentation, factual website privacy and all-screenshot image sitemap; verify mobile/desktop.
+- [x] Finish detailed app presentation, factual website privacy and all-screenshot image sitemap; mobile/desktop navigation and all 19 unique image requests verified, 21 tests passed.
+- [x] Add owner-described ad-free viewing and supported video/music downloads to the detailed app description; do not infer privacy from screenshots.
 - [ ] Submit updated image sitemap to Google: waits for publishing the updated sitemap on the public site.
 - [ ] Complete Android-app privacy details: waits for owner disclosure of app data collection and third-party services.
 - [x] Add supplied Yandex verification file and meta tag; HTTP 200 and exact token verified locally, Google verification preserved. Publish and Yandex ownership confirmation remain owner actions.

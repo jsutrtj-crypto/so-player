@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CheckCircle2, Download, Film, Gauge, Globe2, Headphones, Layers, Lock, Music2, Share2, ShieldCheck, Smartphone, Sparkles } from "lucide-react";
+import { CheckCircle2, Film, Gauge, Globe2, Headphones, Lock, Music2, ShieldCheck, Smartphone, Sparkles } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ApkDownloadButton } from "@/components/ApkDownloadButton";
@@ -8,20 +8,10 @@ import { latestVersion } from "@/data/versions";
 import { appScreenshots } from "@/data/screenshots";
 import { EntertainmentIcon } from "@/components/EntertainmentIcon";
 import { Button } from "@/components/ui/button";
+import { appDetailFeatures } from "@/data/features";
 
 const title = "SK SO PLAYER App Details — Video Downloader, Music & HD Player for Android";
-const description = "Everything about SK SO PLAYER: watch and download videos from YouTube, Facebook, Instagram and TikTok, save music as MP3, pick HD quality, and enjoy shorts, music and your library in one free Android app.";
-
-const highlights = [
-  { icon: Download, t: "Download videos from many platforms", d: "Save supported videos from YouTube, Facebook, Instagram, TikTok and other sites straight to your phone. Share a link to SO PLAYER and it finds the available formats for you." },
-  { icon: Music2, t: "Turn videos into music", d: "Choose the MP3 / audio option to keep only the sound — perfect for songs, podcasts, talks and lessons you want to listen to offline." },
-  { icon: Gauge, t: "Choose your quality", d: "Pick from the qualities the source offers — from small data-saving sizes up to HD — so you control file size and picture." },
-  { icon: Film, t: "Movies, shows & shorts", d: "Browse featured movies, web series, trending videos and a vertical shorts feed, all inside one smooth player." },
-  { icon: Headphones, t: "Music charts & artists", d: "Explore top songs, trending charts and artist collections and play them with a clean, simple music screen." },
-  { icon: Layers, t: "Personal library", d: "Your watch history, downloads and playlists stay together in one place, so finding something again takes seconds." },
-  { icon: Globe2, t: "Browse and save", d: "Open a video in SO PLAYER's built-in browser, choose the So_Player option, then review the video and audio formats available for that source." },
-  { icon: Share2, t: "Share-to-download", d: "For a supported link, tap Share and choose Download with So_Player. Review the available formats before saving. Support depends on the source and its access rules." },
-];
+const description = "Explore SO PLAYER's ad-free video viewing, music, shorts and supported YouTube, Facebook, Instagram and TikTok downloads. See original screenshots, HD and MP3 choices, installation steps and official APK details.";
 
 const steps = [
   "Download the official APK from this website and install it (allow “install unknown apps” once if Android asks).",
@@ -83,7 +73,7 @@ function AppDetailsPage() {
           <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase text-primary"><Sparkles className="size-4" aria-hidden="true" />Android · Video · Music · Downloads</p>
             <h1 className="mt-3 font-display text-4xl font-extrabold sm:text-5xl">{siteConfig.searchName}</h1>
-            <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">Videos, music and shorts in one Android app. Save supported videos in an available HD format or keep the audio as MP3.</p>
+            <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">Ad-free video viewing, music and shorts in one Android app. Save supported videos in an available HD format or keep the audio as MP3.</p>
             <div className="mt-5 flex justify-center"><ApkDownloadButton className="w-full sm:w-auto" /></div>
             <ul className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs font-semibold">
               {["Free APK", "HD & MP3 options", "Guest browsing"].map((b) => <li key={b} className="flex items-center gap-1.5"><CheckCircle2 className="size-4 text-primary" aria-hidden="true" />{b}</li>)}
@@ -98,8 +88,8 @@ function AppDetailsPage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <h2 className="font-display text-3xl font-extrabold sm:text-4xl">What you can do with SO PLAYER</h2>
             <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">SO PLAYER brings video playback, music discovery, short videos and supported downloads together. Browse a feed, follow channels, open a shared link or revisit your library. Available formats depend on the video source; private, restricted or protected content may not be supported.</p>
-            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {highlights.map(({ icon: Icon, t, d }) => (
+            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {appDetailFeatures.map(({ icon: Icon, t, d }) => (
                 <article key={t} className="feature-tile rounded-lg border bg-card p-6">
                   <EntertainmentIcon icon={Icon} tone={Icon === Music2 || Icon === Headphones ? "music" : Icon === Film || Icon === Gauge ? "video" : "brand"} />
                   <h3 className="mt-4 text-lg font-bold">{t}</h3>
