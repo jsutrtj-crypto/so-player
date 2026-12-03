@@ -1,5 +1,5 @@
 import { WaveText } from "@/components/WaveText";
-import { Download, Gauge, Headphones, Languages, Lock, MonitorPlay, Moon, PackageCheck, PlayCircle, Smartphone, Zap } from "lucide-react";
+import { Download, Gauge, Headphones, Languages, Lock, MonitorPlay, PackageCheck, ShieldCheck, PlayCircle, Smartphone, Zap } from "lucide-react";
 import { ApkDownloadButton } from "@/components/ApkDownloadButton";
 import { latestVersion } from "@/data/versions";
 import { siteConfig } from "@/data/site";
@@ -11,14 +11,14 @@ const steps = [
 ];
 
 const reasons = [
-  { icon: Zap, title: "Fast & lightweight", text: "Smooth playback without slowing your phone." },
-  { icon: MonitorPlay, title: "HD video", text: "Watch and save videos in clear HD quality." },
-  { icon: Headphones, title: "Music & MP3", text: "Play music and save audio as MP3." },
-  { icon: Gauge, title: "Quick downloads", text: "Pick a format and download in a few taps." },
-  { icon: Moon, title: "Clean design", text: "Simple, modern screens that are easy to use." },
+  { icon: Zap, title: "Fast & lightweight", text: "Built 100% with Kotlin & Jetpack Compose for smooth playback." },
+  { icon: MonitorPlay, title: "4K HDR video", text: "Stream and save from 240p up to 2160p (4K)." },
+  { icon: Headphones, title: "Music & MP3", text: "Synced lyrics, AutoEq and MP3 / M4A / Opus audio." },
+  { icon: Gauge, title: "2-tap downloads", text: "Share → Download with So_Player → pick a format." },
+  { icon: ShieldCheck, title: "Zero trackers", text: "Privacy-first, with zero external trackers." },
   { icon: Languages, title: "Bangla & English", text: "Guides on this site in both languages." },
   { icon: Lock, title: "Official file", text: "Download only from this official website." },
-  { icon: Smartphone, title: "Made for Android", text: "Built for Android phones of all sizes." },
+  { icon: Smartphone, title: "Android & Android TV", text: "Made for Android phones and Android TV." },
 ];
 
 export function MoreSections() {

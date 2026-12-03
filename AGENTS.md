@@ -28,3 +28,4 @@
 - Terms and download-safety content use one browser-safe legal data module and a shared document layout; separate leaf routes provide their own metadata and sitemap entries.
 - Image sitemap inventory comes from the screenshot and guide data used by each page, not filesystem globs; only include images actually displayed on that page and omit lastmod without page-specific evidence.
 - App Details is a public content route using shared release and screenshot data; qualify platform availability and do not invent performance or app privacy claims.
+- The owner's full app description (feature groups, platforms, formats, search feature list) lives in `src/data/app-profile.ts` and is rendered by the shared FeatureShowcase; pages and structured data read from it so the app is described the same way everywhere.

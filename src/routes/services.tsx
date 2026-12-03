@@ -4,6 +4,7 @@ import { Header } from "@/components/Header";
 import { features } from "@/data/features";
 import { siteConfig } from "@/data/site";
 import { EntertainmentIcon } from "@/components/EntertainmentIcon";
+import { FeatureShowcase } from "@/components/FeatureShowcase";
 
 export const Route = createFileRoute("/services")({
   staticData: { sitemap: true },
@@ -12,12 +13,12 @@ export const Route = createFileRoute("/services")({
       { title: `${siteConfig.searchName} Services — Video, Music & Shorts` },
       {
         name: "description",
-        content: `Explore ${siteConfig.searchName}, the Android video and music platform for movies, shows, shorts, subscriptions and your personal library.`,
+        content: `${siteConfig.searchName} services: ad-free 4K HDR video, fast Shorts, synced-lyric music with AutoEq, and 2-tap watermark-free downloads in 240p–4K MP4, MP3 and M4A for Android and Android TV.`,
       },
       { property: "og:title", content: `${siteConfig.searchName} Services — Video, Music & Shorts` },
       {
         property: "og:description",
-        content: `Explore ${siteConfig.searchName} video and music entertainment services on Android.`,
+        content: `Ad-free 4K HDR video, Shorts, music and watermark-free downloads with ${siteConfig.searchName} on Android and Android TV.`,
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${siteConfig.url}/services` },
@@ -40,7 +41,7 @@ function ServicesPage() {
               Entertainment, <span className="text-primary">all in one place.</span>
             </h1>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              Explore the things you can enjoy with SO PLAYER on Android.
+              Explore the things you can enjoy with So Player on Android and Android TV — from 4K HDR streaming to watermark-free downloads.
             </p>
 
             <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -54,6 +55,7 @@ function ServicesPage() {
             </div>
           </div>
         </section>
+        <FeatureShowcase />
       </main>
       <Footer />
     </div>

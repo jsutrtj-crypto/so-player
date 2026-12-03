@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CheckCircle2, Film, Gauge, Globe2, Headphones, Lock, Music2, ShieldCheck, Smartphone, Sparkles } from "lucide-react";
+import { CheckCircle2, Globe2, Lock, ShieldCheck, Smartphone, Sparkles } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ApkDownloadButton } from "@/components/ApkDownloadButton";
@@ -8,16 +8,17 @@ import { latestVersion } from "@/data/versions";
 import { appScreenshots } from "@/data/screenshots";
 import { EntertainmentIcon } from "@/components/EntertainmentIcon";
 import { Button } from "@/components/ui/button";
-import { appDetailFeatures } from "@/data/features";
+import { FeatureShowcase } from "@/components/FeatureShowcase";
+import { appProfile, searchFeatureList } from "@/data/app-profile";
 
-const title = "SK SO PLAYER App Details — Video Downloader, Music & HD Player for Android";
-const description = "Explore SO PLAYER's ad-free video viewing, music, shorts and supported YouTube, Facebook, Instagram and TikTok downloads. See original screenshots, HD and MP3 choices, installation steps and official APK details.";
+const title = "SK SO PLAYER App Details — 4K HDR Player & Watermark-Free Downloader";
+const description = "Every So Player feature: ad-free 4K HDR player with SponsorBlock, fast Shorts, synced lyrics and AutoEq, 240p–4K MP4, MP3/M4A downloads and 100% watermark-free TikTok, CapCut, Snapchat and Likee saves in 2 taps.";
 
 const steps = [
   "Download the official APK from this website and install it (allow “install unknown apps” once if Android asks).",
-  "Open a video in YouTube, Facebook, Instagram, TikTok or your browser and tap Share.",
-  "Choose SO PLAYER from the share list.",
-  "Pick a video quality or MP3, then tap Download. Your file appears in the Library.",
+  "In TikTok, CapCut, Snapchat, Likee, YouTube, Facebook, Instagram or any app, tap Share → Download with So_Player.",
+  "A translucent floating More formats sheet opens over the source app. Choose 240p–4K MP4, MP3, M4A or HD cover photos (tick “Remember my choice” if you like).",
+  "Tap Download. For protected media, switch to Open in Browser and the built-in browser sniffer captures it automatically.",
 ];
 
 const specs: [string, string][] = [
@@ -26,14 +27,22 @@ const specs: [string, string][] = [
   ["Latest version", `v${latestVersion.version}`],
   ["Updated", latestVersion.releaseDate],
   ["File size", latestVersion.fileSize],
-  ["Platform", "Android (APK)"],
-  ["Category", "Video player & downloader"],
+  ["Platform", `${appProfile.platforms} (APK)`],
+  ["Built with", appProfile.builtWith],
+  ["Streaming quality", `144p up to ${appProfile.maxQuality}`],
+  ["Downloads", "240p–4K MP4, MP3, M4A, Opus"],
+  ["Watermark", "100% free on TikTok, CapCut, Snapchat & Likee"],
+  ["External trackers", "None (developer statement)"],
+  ["Category", "Video & music player, Shorts & downloader"],
   ["Price", "Free"],
   ["Website guides", "English & Bangla"],
 ];
 
 const faq = [
-  { q: "Is SK SO PLAYER just a video player?", a: "No. It is an all-in-one video platform: you can watch videos, shorts and music, and also download supported videos and audio from popular platforms." },
+  { q: "Is SK SO PLAYER just a video player?", a: "No. So Player is an ad-free video & music player, Shorts streamer and 100% watermark-free social downloader for Android and Android TV, with a smart home feed, 4K HDR streaming, synced lyrics and an AutoEq equalizer." },
+  { q: "Which sites can I download from?", a: "Dedicated watermark-free engines cover TikTok, CapCut, Snapchat (Spotlight / Stories) and Likee. So Player also supports YouTube, Facebook, Instagram, Threads, X (Twitter), Reddit, Pinterest and Vimeo." },
+  { q: "Which qualities and formats are available?", a: "Video from 240p up to 2160p (4K) with H.264, VP9 or AV1, audio as MP3, M4A or Opus, and HD cover photos as JPG, PNG or WEBP. The options shown depend on each video's source." },
+  { q: "Does So Player use trackers?", a: "The developer states So Player is privacy-first and contains zero external trackers." },
   { q: "Is it free?", a: "Yes. SO PLAYER is free to download from this official website." },
   { q: "How is the app distributed?", a: "The owner provides SO PLAYER as an APK on this website. The main button selects the latest release, and previous releases remain in Version History." },
   { q: "Is the APK safe?", a: "The file offered here is the original release uploaded by the developer. You can scan it with Google Play Protect before installing — see the Download Safety page." },
@@ -56,7 +65,7 @@ export const Route = createFileRoute("/app-details")({
     scripts: [{ type: "application/ld+json", children: JSON.stringify({
       "@context": "https://schema.org",
       "@graph": [
-        { "@type": "SoftwareApplication", name: siteConfig.searchName, alternateName: siteConfig.name, operatingSystem: "Android", applicationCategory: "MultimediaApplication", softwareVersion: latestVersion.version, fileSize: latestVersion.fileSize, url: `${siteConfig.url}/app-details`, description, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } },
+        { "@type": "SoftwareApplication", name: siteConfig.searchName, alternateName: siteConfig.name, operatingSystem: "Android, Android TV", applicationCategory: "MultimediaApplication", featureList: searchFeatureList, softwareVersion: latestVersion.version, fileSize: latestVersion.fileSize, url: `${siteConfig.url}/app-details`, description, offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } },
         { "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) },
       ],
     }) }],
@@ -71,12 +80,13 @@ function AppDetailsPage() {
       <main>
         <section className="border-b bg-card pt-8 sm:pt-12">
           <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase text-primary"><Sparkles className="size-4" aria-hidden="true" />Android · Video · Music · Downloads</p>
+            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase text-primary"><Sparkles className="size-4" aria-hidden="true" />Android & Android TV · Video · Music · Downloads</p>
             <h1 className="mt-3 font-display text-4xl font-extrabold sm:text-5xl">{siteConfig.searchName}</h1>
-            <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">Ad-free video viewing, music and shorts in one Android app. Save supported videos in an available HD format or keep the audio as MP3.</p>
+            <p className="mx-auto mt-3 max-w-3xl text-sm font-semibold sm:text-base">{appProfile.fullName}</p>
+            <p className="mx-auto mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground">{appProfile.intro}</p>
             <div className="mt-5 flex justify-center"><ApkDownloadButton className="w-full sm:w-auto" /></div>
             <ul className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs font-semibold">
-              {["Free APK", "HD & MP3 options", "Guest browsing"].map((b) => <li key={b} className="flex items-center gap-1.5"><CheckCircle2 className="size-4 text-primary" aria-hidden="true" />{b}</li>)}
+              {["Free APK", "4K HDR", "Watermark-free", "MP3 / M4A", "Zero trackers", "Android TV"].map((b) => <li key={b} className="flex items-center gap-1.5"><CheckCircle2 className="size-4 text-primary" aria-hidden="true" />{b}</li>)}
             </ul>
             <div className="mx-auto mt-6 flex max-w-xl justify-center gap-3 pb-6 sm:gap-6 sm:pb-8">
               {appScreenshots.filter((s) => ["Home", "Music", "Library"].includes(s.title)).map((s) => <img key={s.title} src={s.src} alt={s.alt} className="h-44 min-w-0 max-w-[30%] rounded-lg border object-contain sm:h-64" />)}
@@ -84,21 +94,7 @@ function AppDetailsPage() {
           </div>
         </section>
 
-        <section className="py-16 sm:py-20">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <h2 className="font-display text-3xl font-extrabold sm:text-4xl">What you can do with SO PLAYER</h2>
-            <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">SO PLAYER brings video playback, music discovery, short videos and supported downloads together. Browse a feed, follow channels, open a shared link or revisit your library. Available formats depend on the video source; private, restricted or protected content may not be supported.</p>
-            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {appDetailFeatures.map(({ icon: Icon, t, d }) => (
-                <article key={t} className="feature-tile rounded-lg border bg-card p-6">
-                  <EntertainmentIcon icon={Icon} tone={Icon === Music2 || Icon === Headphones ? "music" : Icon === Film || Icon === Gauge ? "video" : "brand"} />
-                  <h3 className="mt-4 text-lg font-bold">{t}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{d}</p>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
+        <FeatureShowcase id="features" className="bg-background" />
 
         <section className="editorial-section py-16 sm:py-20">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

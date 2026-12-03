@@ -1,13 +1,13 @@
 export const siteConfig = {
   name: "SO PLAYER",
   searchName: "SK SO PLAYER",
-  searchTitle: "SK SO PLAYER — Official Android Video & Music Platform",
+  searchTitle: "SK SO PLAYER — Ad-Free Video, Music & Watermark-Free Downloader APK",
   searchDescription:
-    "SK SO PLAYER is an Android video and music platform for playback, shorts and supported downloads from YouTube, Facebook, Instagram and TikTok. Explore available HD and MP3 formats, your personal library and the official SO PLAYER APK.",
+    "Download So Player APK for Android — Stream 4K HDR videos, Shorts & synced music without trackers, skip sponsors with SponsorBlock, and download videos in 240p–4K MP4, MP3/M4A & 100% watermark-free from TikTok, CapCut, Snapchat, Likee, Facebook & Instagram in 2 easy taps.",
   url: "https://so-player.lovable.app",
   tagline: "Your Entertainment, One Player.",
   description:
-    "Watch videos, explore shorts and enjoy music with SO PLAYER. Save supported YouTube, Facebook, Instagram and TikTok videos, choose the available video quality or audio format, and keep your history, downloads and playlists together on Android.",
+    "So Player is a fast, privacy-first Android & Android TV media hub. Stream up to 4K HDR, enjoy Shorts and synced music lyrics with a pro equalizer, skip sponsors automatically, and download videos, MP3/M4A audio and HD covers—100% watermark-free from TikTok, CapCut, Snapchat and Likee—in two taps, with zero external trackers.",
   copyright: "© 2026 SO PLAYER. All rights reserved.",
 };
 

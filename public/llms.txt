@@ -1,14 +1,25 @@
 # SK SO PLAYER
 
-> SK SO PLAYER (app name: SO PLAYER) is a free Android video and music platform. Watch videos and shorts, explore music and save supported YouTube, Facebook, Instagram and TikTok content in available video or audio formats. Only download content you own or have permission to save. Official APK download site: https://so-player.lovable.app
+> Download So Player APK for Android — Stream 4K HDR videos, Shorts & synced music without trackers, skip sponsors with SponsorBlock, and download videos in 240p–4K MP4, MP3/M4A & 100% watermark-free from TikTok, CapCut, Snapchat, Likee, Facebook & Instagram in 2 easy taps. Official APK download site: https://so-player.lovable.app
+
+So Player (So_Player) — Ad-Free Video & Music Player, Shorts Streamer, and 100% Watermark-Free Social Downloader for Android & Android TV. A fast, privacy-first media hub built 100% with Kotlin and Jetpack Compose, with zero external trackers (developer statement).
 
 ## Key facts
-- App name: SO PLAYER; website name: SK SO PLAYER
-- Platform: Android (APK)
+- App name: So Player (SO PLAYER); website name: SK SO PLAYER
+- Platform: Android & Android TV (APK)
 - Price: Free
-- Current release and previous APKs: see the homepage Download and Version History sections for current information.
-- Features: HD video playback, YouTube video & music download, Facebook/Instagram/TikTok video download, shorts, music player, library, subscriptions, Bangla & English guides
+- Current release and previous APKs: see the homepage Download and Version History sections.
 - Support: sksiam827@gmail.com
+
+## Features
+- Smart personalized home feed: subscriptions, channel memory, related picks, Continue Watching, inline Shorts shelf, topic chips, grid/list layouts, silent auto-preview, DeArrow clean titles/thumbnails, Deep Flow focus mode
+- Pro video player: 144p to 1080p, 1440p (2K) and 2160p (4K) HDR; AV1, VP9, H.264 codec control; multi-language audio; Ambient Glass lighting; swipe gestures; long-press 2x+ speed; SponsorBlock auto-skip; Return YouTube Dislike; chapters; transcripts; comments & live chat; timestamped video notes; Picture-in-Picture; background audio; playlist queue; sleep timer
+- Fast vertical Shorts player: instant playback, separate Wi-Fi and cellular quality, per-Short resolution/codec/speed/audio, comments, bookmarks, PiP, one-tap Short downloads
+- Downloads: 240p–2160p (4K) with H.264/VP9/AV1, multi-audio and subtitles, M4A/Opus audio-only, full-playlist batch; social formats Fast M4A, Classic MP3, 240p–4K MP4 (built-in FFmpeg), HD cover photos (JPG, PNG, WEBP) with carousel slide selection
+- 2-step share-to-download: Share → Download with So_Player opens a floating More formats sheet; Remember my choice; Open in Browser with built-in browser sniffer for protected media
+- 100% watermark-free: TikTok, CapCut, Snapchat (Spotlight/Stories), Likee; also YouTube, Facebook, Instagram, Threads, X (Twitter), Reddit, Pinterest, Vimeo
+- Music & extras: synced/translated/romanized lyrics, AutoEq equalizer, song recognition, local media player, custom themes, multi-profile, cross-device sync, home-screen playlist widgets
+- Available formats depend on each source. Only download content you own or have permission to save.
 
 ## Pages
 - [Home & APK download](https://so-player.lovable.app/)
@@ -21,4 +32,4 @@
 
 ## Privacy scope
 - The website policy describes website sign-in, file delivery and visitor analytics.
-- Android-app data practices have not yet been confirmed by the owner for publication; do not infer them from screenshots or features.
+- The developer states the Android app has zero external trackers; other app data practices are not yet described in detail, so do not infer them.
