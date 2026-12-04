@@ -1,3 +1,4 @@
+- [x] Rebuild the Privacy Policy in three parts (app, usage rules and limits, website) in the style of a large video platform's policy; where app activity is stored and the sync/lyrics providers remain unconfirmed pending owner answers.
 - [x] Use the owner's exact Google search description and spread the owner's full app feature description across Home, App Details, Services, About section, privacy note, structured data and llms.txt.
 - [x] Finish detailed app presentation, factual website privacy and all-screenshot image sitemap; mobile/desktop navigation and all 19 unique image requests verified, 21 tests passed.
 - [x] Add owner-described ad-free viewing and supported video/music downloads to the detailed app description; do not infer privacy from screenshots.

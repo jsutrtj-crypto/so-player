@@ -31,5 +31,7 @@ So Player (So_Player) — Ad-Free Video & Music Player, Shorts Streamer, and 100
 - [Download Safety](https://so-player.lovable.app/download-safety)
 
 ## Privacy scope
-- The website policy describes website sign-in, file delivery and visitor analytics.
-- The developer states the Android app has zero external trackers; other app data practices are not yet described in detail, so do not infer them.
+- The Privacy Policy has three parts: the So Player app, what you can do with it and its limits, and this website (sign-in, file delivery, cookies and visitor analytics).
+- So Player is a player and downloader. It has no video upload, channel or publishing feature.
+- The developer states the Android app has zero external trackers. Whether app activity is kept only on the device or also on a server is not yet confirmed, so do not infer it.
+- Only save content you own or have permission to save; creators, rights holders and source platforms can act on misuse.
